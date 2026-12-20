@@ -1,0 +1,42 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+CDE000000000000000000028 = {isa = PBXFileReference; lastKnownFileType = text; path = threshold_results.csv; sourceTree = "<group>"; };
+ABCDE0000000000000000002 = {isa = PBXFileReference; lastKnownFileType = text; path = benchmark_strings.csv; sourceTree = "<group>"; };
+ABCDE0000000000000000001 = {isa = PBXFileReference; lastKnownFileType = image.png; path = sorting_strings.png; sourceTree = "<group>"; };
+ABCDEF1234567890ABCDEF12 = {isa = PBXFileReference; lastKnownFileType = image.png; path = sorting_comparison.png; sourceTree = "<group>"; };
+DEE2A3606EBC4FEE9B163CAE = { isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "main.cpp"; sourceTree = "<group>"; };
+01FB774055DF49BEB657DC82 = { isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "quick_sort.h"; sourceTree = "<group>"; };
+8F4BFD75BBE24FFD819148C7 = { isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Array.h"; sourceTree = "<group>"; };
+D05288BAE4264832BB4A0AC1 = { isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "array_sort.h"; sourceTree = "<group>"; };
+8E949584B78E4F97996F0A91 = { isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "tests.cpp"; sourceTree = "<group>"; };
+EE1255C5D1104E4BA2D6E859 = { isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = "benchmark.cpp"; sourceTree = "<group>"; };
+E4A21DE00B214D95BAD486FE = { isa = PBXFileReference; lastKnownFileType = text; path = "benchmark_results.csv"; sourceTree = "<group>"; };
+0FFCA5B9320647D4B770FF54 = { isa = PBXFileReference; lastKnownFileType = text; path = "README.md"; sourceTree = "<group>"; };
+EA49E36230864AB0A7761EBE = { isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = QuickSort; sourceTree = BUILT_PRODUCTS_DIR; };
+909ABD613FE94587B91DF51F = { isa = PBXBuildFile; fileRef = DEE2A3606EBC4FEE9B163CAE; };
+AAD7A1730A5B41C5B5811A1D = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (909ABD613FE94587B91DF51F,); runOnlyForDeploymentPostprocessing = 0; };
+E98BB9900A5041FBABEF40F3 = { isa = XCBuildConfiguration; name = Debug; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_CXX_LANGUAGE_STANDARD = "c++17"; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 13.0; CODE_SIGNING_ALLOWED = NO; PRODUCT_NAME = "$(TARGET_NAME)"; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; WARNING_CFLAGS = "-Wall -Wextra -Wpedantic"; GCC_OPTIMIZATION_LEVEL = 0;}; };
+D2FBC79C90B546E887FDA74C = { isa = XCBuildConfiguration; name = Release; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_CXX_LANGUAGE_STANDARD = "c++17"; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 13.0; CODE_SIGNING_ALLOWED = NO; PRODUCT_NAME = "$(TARGET_NAME)"; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; WARNING_CFLAGS = "-Wall -Wextra -Wpedantic"; GCC_OPTIMIZATION_LEVEL = 2;}; };
+3802D6E7586648A780FD65EB = { isa = XCConfigurationList; buildConfigurations = (E98BB9900A5041FBABEF40F3,D2FBC79C90B546E887FDA74C,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+4F0C9C04A1EA4093A335EE91 = { isa = PBXNativeTarget; name = QuickSort; productName = QuickSort; productReference = EA49E36230864AB0A7761EBE; productType = "com.apple.product-type.tool"; buildConfigurationList = 3802D6E7586648A780FD65EB; buildPhases = (AAD7A1730A5B41C5B5811A1D,); buildRules = (); dependencies = (); };
+FEF56595383B4DA3B6242091 = { isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = Tests; sourceTree = BUILT_PRODUCTS_DIR; };
+C1F2DE1974E3422985FC07D9 = { isa = PBXBuildFile; fileRef = 8E949584B78E4F97996F0A91; };
+F61729FBA12044269571D981 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (C1F2DE1974E3422985FC07D9,); runOnlyForDeploymentPostprocessing = 0; };
+3DCE5EBCAACF4F2A9E62A93A = { isa = XCBuildConfiguration; name = Debug; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_CXX_LANGUAGE_STANDARD = "c++17"; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 13.0; CODE_SIGNING_ALLOWED = NO; PRODUCT_NAME = "$(TARGET_NAME)"; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; WARNING_CFLAGS = "-Wall -Wextra -Wpedantic"; GCC_OPTIMIZATION_LEVEL = 0;}; };
+3E767B4C37354F2D9DBEF9D1 = { isa = XCBuildConfiguration; name = Release; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_CXX_LANGUAGE_STANDARD = "c++17"; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 13.0; CODE_SIGNING_ALLOWED = NO; PRODUCT_NAME = "$(TARGET_NAME)"; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; WARNING_CFLAGS = "-Wall -Wextra -Wpedantic"; GCC_OPTIMIZATION_LEVEL = 2;}; };
+90045B1C61684FFEBC92CC4F = { isa = XCConfigurationList; buildConfigurations = (3DCE5EBCAACF4F2A9E62A93A,3E767B4C37354F2D9DBEF9D1,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+F8B94D5C17494408B691AC39 = { isa = PBXNativeTarget; name = Tests; productName = Tests; productReference = FEF56595383B4DA3B6242091; productType = "com.apple.product-type.tool"; buildConfigurationList = 90045B1C61684FFEBC92CC4F; buildPhases = (F61729FBA12044269571D981,); buildRules = (); dependencies = (); };
+5662D3C60A37433D925B7ACB = { isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = Benchmark; sourceTree = BUILT_PRODUCTS_DIR; };
+8485DA8EE7DD4FE5A0B9538E = { isa = PBXBuildFile; fileRef = EE1255C5D1104E4BA2D6E859; };
+2B30B0067C66443380DB0A53 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (8485DA8EE7DD4FE5A0B9538E,); runOnlyForDeploymentPostprocessing = 0; };
+208A53B7FEC047E3A6AB2222 = { isa = XCBuildConfiguration; name = Debug; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_CXX_LANGUAGE_STANDARD = "c++17"; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 13.0; CODE_SIGNING_ALLOWED = NO; PRODUCT_NAME = "$(TARGET_NAME)"; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; WARNING_CFLAGS = "-Wall -Wextra -Wpedantic"; GCC_OPTIMIZATION_LEVEL = 2;}; };
+6CA66DE1CB414200AB4D37CA = { isa = XCBuildConfiguration; name = Release; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_CXX_LANGUAGE_STANDARD = "c++17"; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 13.0; CODE_SIGNING_ALLOWED = NO; PRODUCT_NAME = "$(TARGET_NAME)"; GCC_WARN_64_TO_32_BIT_CONVERSION = YES; WARNING_CFLAGS = "-Wall -Wextra -Wpedantic"; GCC_OPTIMIZATION_LEVEL = 2;}; };
+77D215F088974592B3C8C87F = { isa = XCConfigurationList; buildConfigurations = (208A53B7FEC047E3A6AB2222,6CA66DE1CB414200AB4D37CA,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+F9011AFBAE5F4099B0209354 = { isa = PBXNativeTarget; name = Benchmark; productName = Benchmark; productReference = 5662D3C60A37433D925B7ACB; productType = "com.apple.product-type.tool"; buildConfigurationList = 77D215F088974592B3C8C87F; buildPhases = (2B30B0067C66443380DB0A53,); buildRules = (); dependencies = (); };
+3FD21D5FA31E4E3B94258ED7 = { isa = PBXGroup; name = Products; children = (EA49E36230864AB0A7761EBE,FEF56595383B4DA3B6242091,5662D3C60A37433D925B7ACB,); sourceTree = "<group>"; };
+4E829A18CFFF4149BEC3CFE0 = { isa = PBXGroup; children = (CDE000000000000000000028,ABCDE0000000000000000001,ABCDE0000000000000000002,ABCDEF1234567890ABCDEF12,DEE2A3606EBC4FEE9B163CAE,01FB774055DF49BEB657DC82,8F4BFD75BBE24FFD819148C7,D05288BAE4264832BB4A0AC1,8E949584B78E4F97996F0A91,EE1255C5D1104E4BA2D6E859,E4A21DE00B214D95BAD486FE,0FFCA5B9320647D4B770FF54,3FD21D5FA31E4E3B94258ED7,); sourceTree = "<group>"; };
+E1233788D1F94AF8BDE9AD26 = { isa = XCBuildConfiguration; name = Debug; buildSettings = {}; };
+EF4AAF349CC943B0BF60E926 = { isa = XCBuildConfiguration; name = Release; buildSettings = {}; };
+94C3254E3362436695373598 = { isa = XCConfigurationList; buildConfigurations = (E1233788D1F94AF8BDE9AD26,EF4AAF349CC943B0BF60E926,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+048D39281B96433FA1A6E926 = { isa = PBXProject; buildConfigurationList = 94C3254E3362436695373598; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; mainGroup = 4E829A18CFFF4149BEC3CFE0; productRefGroup = 3FD21D5FA31E4E3B94258ED7; projectDirPath = ""; projectRoot = ""; targets = (4F0C9C04A1EA4093A335EE91,F8B94D5C17494408B691AC39,F9011AFBAE5F4099B0209354,); };
+}; rootObject = 048D39281B96433FA1A6E926; }
